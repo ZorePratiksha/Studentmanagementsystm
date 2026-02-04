@@ -11,8 +11,6 @@ public class SpringProjectNum2Application {
 
 		SpringApplication.run(SpringProjectNum2Application.class, args);
 
-
-
 	}
 
 }
