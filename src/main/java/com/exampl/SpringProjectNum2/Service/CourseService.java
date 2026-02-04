@@ -4,7 +4,7 @@ import com.exampl.SpringProjectNum2.Entity.Student;
 import com.exampl.SpringProjectNum2.Entity.StudentCourse;
 import com.exampl.SpringProjectNum2.Repository.CourseRepository;
 import com.exampl.SpringProjectNum2.Repository.StudentRepository;
-import jakarta.persistence.Column;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -13,7 +13,6 @@ import java.util.List;
 
 @Service
 public class CourseService {
-
 
     @Autowired
     private CourseRepository courseRepository;
