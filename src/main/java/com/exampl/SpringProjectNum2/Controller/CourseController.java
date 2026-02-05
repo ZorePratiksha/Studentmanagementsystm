@@ -28,7 +28,6 @@ public class CourseController {
         return courseService.getAllCourses();
     }
 
-    // Update Course
     @PutMapping("/update/{id}")
     public StudentCourse updateCourse(@PathVariable Long id,
                                       @RequestBody StudentCourse course) {
